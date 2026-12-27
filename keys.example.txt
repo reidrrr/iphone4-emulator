@@ -1,0 +1,11 @@
+# Decryption keys for iPhone3,1 iOS 6.1.3 (10B329). They are not part of this
+# project: copy this file to work/keys.txt and fill in your own.
+ROOTFS_KEY =            # 048-2748-005.dmg, 72 hex digits
+KERNELCACHE_IV =        # 32 hex digits, as every IV
+KERNELCACHE_KEY =       # 64 hex digits, as every key below
+DEVICETREE_IV =
+DEVICETREE_KEY =
+RAMDISK_IV =            # 048-2441-007.dmg, the restore RAM disk
+RAMDISK_KEY =
+APPLELOGO_IV =          # optional: the logo shown while booting
+APPLELOGO_KEY =

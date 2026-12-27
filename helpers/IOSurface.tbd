@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /System/Library/PrivateFrameworks/IOSurface.framework/IOSurface
+current-version: 1
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _IOSurfaceAcceleratorTransferSurface, _IOSurfaceAcceleratorBlitSurface ]
+...

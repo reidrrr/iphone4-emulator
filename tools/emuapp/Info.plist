@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>qemu-system-arm</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.ios6-emu</string>
+	<key>CFBundleName</key>
+	<string>iOS 6 Emulator</string>
+	<key>CFBundleDisplayName</key>
+	<string>iOS 6 Emulator</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>NSCameraUsageDescription</key>
+	<string>The emulated iPhone's cameras show what this Mac's camera sees, while an iOS app uses them.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The emulated iPhone's microphone is this Mac's, while an iOS app records.</string>
+</dict>
+</plist>

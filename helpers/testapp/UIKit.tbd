@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /System/Library/Frameworks/UIKit.framework/UIKit
+current-version: 2380
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _UIApplicationMain ]
+...

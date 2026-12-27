@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+current-version: 275
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _IOServiceGetMatchingService, _IOServiceMatching, _IOServiceOpen, _IOConnectCallScalarMethod, _IOServiceClose, _IOObjectRelease, _kIOMasterPortDefault, _IOPMAssertionCreateWithName ]
+...

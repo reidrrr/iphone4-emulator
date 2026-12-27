@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /usr/lib/libSystem.B.dylib
+current-version: 173.8
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _printf, _puts, _mach_task_self_, _dlopen, _dlsym, _dlerror, _exit, _access, _mkdir, _execv, _fork, _setsid, _setuid, _setgid, ___error, _strerror, _syscall, _open, _write, _close, _malloc, _snprintf, _sleep, _fflush, ___stdoutp, _sync, dyld_stub_binder ]
+...

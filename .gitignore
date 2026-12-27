@@ -1,0 +1,20 @@
+# Everything setup.sh downloads or makes, Apple's firmware included, stays here
+/work/
+
+# Firmware and apps never belong in this repository
+*.ipsw
+*.ipa
+*.dmg
+*.img
+*.img3
+*.hfs
+keys.txt
+
+# Built helpers
+/helpers/*.dylib
+/helpers/emu-appd
+/helpers/emu-install
+/helpers/keybag_bootstrap
+
+__pycache__/
+.DS_Store

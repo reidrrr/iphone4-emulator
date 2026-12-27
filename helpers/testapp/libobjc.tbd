@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /usr/lib/libobjc.A.dylib
+current-version: 551
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _objc_getClass, _objc_msgSend, _sel_registerName, _objc_allocateClassPair, _class_addMethod, _objc_registerClassPair ]
+...

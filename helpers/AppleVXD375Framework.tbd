@@ -1,0 +1,9 @@
+--- !tapi-tbd-v2
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /System/Library/PrivateFrameworks/AppleVXD375Framework.framework/AppleVXD375Framework
+current-version: 1
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _AppleVXD375CheckPlatform, _AppleVXD375OpenConnection, _AppleVXD375CloseConnection, _AppleVXD375InitializeDecoder, _AppleVXD375TerminateDecoder, _AppleVXD375DecodeFrame, _AppleVXD375GetParameter, _AppleVXD375SetParameter ]
+...
